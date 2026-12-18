@@ -9,69 +9,61 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TermsRouteImport } from './routes/terms'
-import { Route as ResetPasswordRouteImport } from './routes/reset-password'
-import { Route as PrivacyRouteImport } from './routes/privacy'
-import { Route as OnboardingRouteImport } from './routes/onboarding'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
-import { Route as CashierRouteImport } from './routes/_cashier'
-import { Route as AuthenticatedRouteImport } from './routes/_authenticated'
-import { Route as AdminRouteImport } from './routes/_admin'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AuthenticatedTransactionsRouteImport } from './routes/_authenticated.transactions'
-import { Route as AuthenticatedProfileRouteImport } from './routes/_authenticated.profile'
-import { Route as AuthenticatedPaymentsRouteImport } from './routes/_authenticated.payments'
-import { Route as AuthenticatedNotificationsRouteImport } from './routes/_authenticated.notifications'
-import { Route as AuthenticatedHomeRouteImport } from './routes/_authenticated.home'
+import { Route as AdminRouteImport } from './routes/_admin'
+import { Route as AuthenticatedRouteImport } from './routes/_authenticated'
+import { Route as CashierRouteImport } from './routes/_cashier'
+import { Route as ForgotPasswordRouteImport } from './routes/forgot-password'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as OnboardingRouteImport } from './routes/onboarding'
+import { Route as PrivacyRouteImport } from './routes/privacy'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as TermsRouteImport } from './routes/terms'
 import { Route as AuthenticatedChildrenRouteImport } from './routes/_authenticated.children'
-import { Route as CashierCashierIndexRouteImport } from './routes/_cashier.cashier.index'
-import { Route as AuthenticatedReceiptsIndexRouteImport } from './routes/_authenticated.receipts.index'
+import { Route as AuthenticatedHomeRouteImport } from './routes/_authenticated.home'
+import { Route as AuthenticatedNotificationsRouteImport } from './routes/_authenticated.notifications'
+import { Route as AuthenticatedPaymentsRouteImport } from './routes/_authenticated.payments'
+import { Route as AuthenticatedProfileRouteImport } from './routes/_authenticated.profile'
+import { Route as AuthenticatedTransactionsRouteImport } from './routes/_authenticated.transactions'
 import { Route as AdminAdminIndexRouteImport } from './routes/_admin.admin.index'
-import { Route as CashierCashierStudentsRouteImport } from './routes/_cashier.cashier.students'
-import { Route as CashierCashierProfileRouteImport } from './routes/_cashier.cashier.profile'
-import { Route as CashierCashierNotificationsRouteImport } from './routes/_cashier.cashier.notifications'
-import { Route as CashierCashierCollectionsRouteImport } from './routes/_cashier.cashier.collections'
-import { Route as AuthenticatedReportsPaymentsRouteImport } from './routes/_authenticated.reports.payments'
-import { Route as AuthenticatedReceiptsIdRouteImport } from './routes/_authenticated.receipts.$id'
-import { Route as AdminAdminStudentsOverviewRouteImport } from './routes/_admin.admin.students-overview'
-import { Route as AdminAdminStudentsRouteImport } from './routes/_admin.admin.students'
-import { Route as AdminAdminProfileRouteImport } from './routes/_admin.admin.profile'
-import { Route as AdminAdminParentsRouteImport } from './routes/_admin.admin.parents'
-import { Route as AdminAdminNotificationsRouteImport } from './routes/_admin.admin.notifications'
-import { Route as AdminAdminFeesRouteImport } from './routes/_admin.admin.fees'
 import { Route as AdminAdminCollectionsRouteImport } from './routes/_admin.admin.collections'
-import { Route as AdminAdminUsersIndexRouteImport } from './routes/_admin.admin.users.index'
+import { Route as AdminAdminFeesRouteImport } from './routes/_admin.admin.fees'
+import { Route as AdminAdminNotificationsRouteImport } from './routes/_admin.admin.notifications'
+import { Route as AdminAdminParentsRouteImport } from './routes/_admin.admin.parents'
+import { Route as AdminAdminProfileRouteImport } from './routes/_admin.admin.profile'
+import { Route as AdminAdminStudentsRouteImport } from './routes/_admin.admin.students'
+import { Route as AdminAdminStudentsOverviewRouteImport } from './routes/_admin.admin.students-overview'
+import { Route as AuthenticatedReceiptsIndexRouteImport } from './routes/_authenticated.receipts.index'
+import { Route as AuthenticatedReceiptsIdRouteImport } from './routes/_authenticated.receipts.$id'
+import { Route as AuthenticatedReportsPaymentsRouteImport } from './routes/_authenticated.reports.payments'
+import { Route as CashierCashierIndexRouteImport } from './routes/_cashier.cashier.index'
+import { Route as CashierCashierCollectionsRouteImport } from './routes/_cashier.cashier.collections'
+import { Route as CashierCashierNotificationsRouteImport } from './routes/_cashier.cashier.notifications'
+import { Route as CashierCashierProfileRouteImport } from './routes/_cashier.cashier.profile'
+import { Route as CashierCashierStudentsRouteImport } from './routes/_cashier.cashier.students'
 import { Route as AdminAdminSchoolsIndexRouteImport } from './routes/_admin.admin.schools.index'
-import { Route as AdminAdminUsersNewRouteImport } from './routes/_admin.admin.users.new'
-import { Route as AdminAdminUsersIdRouteImport } from './routes/_admin.admin.users.$id'
-import { Route as AdminAdminStudentsNewRouteImport } from './routes/_admin.admin.students.new'
-import { Route as AdminAdminSchoolsNewRouteImport } from './routes/_admin.admin.schools.new'
 import { Route as AdminAdminSchoolsIdRouteImport } from './routes/_admin.admin.schools.$id'
+import { Route as AdminAdminSchoolsNewRouteImport } from './routes/_admin.admin.schools.new'
+import { Route as AdminAdminStudentsNewRouteImport } from './routes/_admin.admin.students.new'
+import { Route as AdminAdminUsersIndexRouteImport } from './routes/_admin.admin.users.index'
+import { Route as AdminAdminUsersIdRouteImport } from './routes/_admin.admin.users.$id'
+import { Route as AdminAdminUsersNewRouteImport } from './routes/_admin.admin.users.new'
 
-const TermsRoute = TermsRouteImport.update({
-  id: '/terms',
-  path: '/terms',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ResetPasswordRoute = ResetPasswordRouteImport.update({
-  id: '/reset-password',
-  path: '/reset-password',
+const AdminRoute = AdminRouteImport.update({
+  id: '/_admin',
   getParentRoute: () => rootRouteImport,
 } as any)
-const PrivacyRoute = PrivacyRouteImport.update({
-  id: '/privacy',
-  path: '/privacy',
+const AuthenticatedRoute = AuthenticatedRouteImport.update({
+  id: '/_authenticated',
   getParentRoute: () => rootRouteImport,
 } as any)
-const OnboardingRoute = OnboardingRouteImport.update({
-  id: '/onboarding',
-  path: '/onboarding',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
+const CashierRoute = CashierRouteImport.update({
+  id: '/_cashier',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
@@ -79,37 +71,39 @@ const ForgotPasswordRoute = ForgotPasswordRouteImport.update({
   path: '/forgot-password',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CashierRoute = CashierRouteImport.update({
-  id: '/_cashier',
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedRoute = AuthenticatedRouteImport.update({
-  id: '/_authenticated',
+const OnboardingRoute = OnboardingRouteImport.update({
+  id: '/onboarding',
+  path: '/onboarding',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AdminRoute = AdminRouteImport.update({
-  id: '/_admin',
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AuthenticatedTransactionsRoute =
-  AuthenticatedTransactionsRouteImport.update({
-    id: '/transactions',
-    path: '/transactions',
-    getParentRoute: () => AuthenticatedRoute,
-  } as any)
-const AuthenticatedProfileRoute = AuthenticatedProfileRouteImport.update({
-  id: '/profile',
-  path: '/profile',
+const TermsRoute = TermsRouteImport.update({
+  id: '/terms',
+  path: '/terms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AuthenticatedChildrenRoute = AuthenticatedChildrenRouteImport.update({
+  id: '/children',
+  path: '/children',
   getParentRoute: () => AuthenticatedRoute,
 } as any)
-const AuthenticatedPaymentsRoute = AuthenticatedPaymentsRouteImport.update({
-  id: '/payments',
-  path: '/payments',
+const AuthenticatedHomeRoute = AuthenticatedHomeRouteImport.update({
+  id: '/home',
+  path: '/home',
   getParentRoute: () => AuthenticatedRoute,
 } as any)
 const AuthenticatedNotificationsRoute =
@@ -118,25 +112,20 @@ const AuthenticatedNotificationsRoute =
     path: '/notifications',
     getParentRoute: () => AuthenticatedRoute,
   } as any)
-const AuthenticatedHomeRoute = AuthenticatedHomeRouteImport.update({
-  id: '/home',
-  path: '/home',
+const AuthenticatedPaymentsRoute = AuthenticatedPaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
   getParentRoute: () => AuthenticatedRoute,
 } as any)
-const AuthenticatedChildrenRoute = AuthenticatedChildrenRouteImport.update({
-  id: '/children',
-  path: '/children',
+const AuthenticatedProfileRoute = AuthenticatedProfileRouteImport.update({
+  id: '/profile',
+  path: '/profile',
   getParentRoute: () => AuthenticatedRoute,
 } as any)
-const CashierCashierIndexRoute = CashierCashierIndexRouteImport.update({
-  id: '/cashier/',
-  path: '/cashier/',
-  getParentRoute: () => CashierRoute,
-} as any)
-const AuthenticatedReceiptsIndexRoute =
-  AuthenticatedReceiptsIndexRouteImport.update({
-    id: '/receipts/',
-    path: '/receipts/',
+const AuthenticatedTransactionsRoute =
+  AuthenticatedTransactionsRouteImport.update({
+    id: '/transactions',
+    path: '/transactions',
     getParentRoute: () => AuthenticatedRoute,
   } as any)
 const AdminAdminIndexRoute = AdminAdminIndexRouteImport.update({
@@ -144,63 +133,9 @@ const AdminAdminIndexRoute = AdminAdminIndexRouteImport.update({
   path: '/admin/',
   getParentRoute: () => AdminRoute,
 } as any)
-const CashierCashierStudentsRoute = CashierCashierStudentsRouteImport.update({
-  id: '/cashier/students',
-  path: '/cashier/students',
-  getParentRoute: () => CashierRoute,
-} as any)
-const CashierCashierProfileRoute = CashierCashierProfileRouteImport.update({
-  id: '/cashier/profile',
-  path: '/cashier/profile',
-  getParentRoute: () => CashierRoute,
-} as any)
-const CashierCashierNotificationsRoute =
-  CashierCashierNotificationsRouteImport.update({
-    id: '/cashier/notifications',
-    path: '/cashier/notifications',
-    getParentRoute: () => CashierRoute,
-  } as any)
-const CashierCashierCollectionsRoute =
-  CashierCashierCollectionsRouteImport.update({
-    id: '/cashier/collections',
-    path: '/cashier/collections',
-    getParentRoute: () => CashierRoute,
-  } as any)
-const AuthenticatedReportsPaymentsRoute =
-  AuthenticatedReportsPaymentsRouteImport.update({
-    id: '/reports/payments',
-    path: '/reports/payments',
-    getParentRoute: () => AuthenticatedRoute,
-  } as any)
-const AuthenticatedReceiptsIdRoute = AuthenticatedReceiptsIdRouteImport.update({
-  id: '/receipts/$id',
-  path: '/receipts/$id',
-  getParentRoute: () => AuthenticatedRoute,
-} as any)
-const AdminAdminStudentsOverviewRoute =
-  AdminAdminStudentsOverviewRouteImport.update({
-    id: '/admin/students-overview',
-    path: '/admin/students-overview',
-    getParentRoute: () => AdminRoute,
-  } as any)
-const AdminAdminStudentsRoute = AdminAdminStudentsRouteImport.update({
-  id: '/admin/students',
-  path: '/admin/students',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminAdminProfileRoute = AdminAdminProfileRouteImport.update({
-  id: '/admin/profile',
-  path: '/admin/profile',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminAdminParentsRoute = AdminAdminParentsRouteImport.update({
-  id: '/admin/parents',
-  path: '/admin/parents',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminAdminNotificationsRoute = AdminAdminNotificationsRouteImport.update({
-  id: '/admin/notifications',
-  path: '/admin/notifications',
+const AdminAdminCollectionsRoute = AdminAdminCollectionsRouteImport.update({
+  id: '/admin/collections',
+  path: '/admin/collections',
   getParentRoute: () => AdminRoute,
 } as any)
 const AdminAdminFeesRoute = AdminAdminFeesRouteImport.update({
@@ -208,29 +143,89 @@ const AdminAdminFeesRoute = AdminAdminFeesRouteImport.update({
   path: '/admin/fees',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminCollectionsRoute = AdminAdminCollectionsRouteImport.update({
-  id: '/admin/collections',
-  path: '/admin/collections',
+const AdminAdminNotificationsRoute = AdminAdminNotificationsRouteImport.update({
+  id: '/admin/notifications',
+  path: '/admin/notifications',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminUsersIndexRoute = AdminAdminUsersIndexRouteImport.update({
-  id: '/admin/users/',
-  path: '/admin/users/',
+const AdminAdminParentsRoute = AdminAdminParentsRouteImport.update({
+  id: '/admin/parents',
+  path: '/admin/parents',
   getParentRoute: () => AdminRoute,
+} as any)
+const AdminAdminProfileRoute = AdminAdminProfileRouteImport.update({
+  id: '/admin/profile',
+  path: '/admin/profile',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminAdminStudentsRoute = AdminAdminStudentsRouteImport.update({
+  id: '/admin/students',
+  path: '/admin/students',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminAdminStudentsOverviewRoute =
+  AdminAdminStudentsOverviewRouteImport.update({
+    id: '/admin/students-overview',
+    path: '/admin/students-overview',
+    getParentRoute: () => AdminRoute,
+  } as any)
+const AuthenticatedReceiptsIndexRoute =
+  AuthenticatedReceiptsIndexRouteImport.update({
+    id: '/receipts/',
+    path: '/receipts/',
+    getParentRoute: () => AuthenticatedRoute,
+  } as any)
+const AuthenticatedReceiptsIdRoute = AuthenticatedReceiptsIdRouteImport.update({
+  id: '/receipts/$id',
+  path: '/receipts/$id',
+  getParentRoute: () => AuthenticatedRoute,
+} as any)
+const AuthenticatedReportsPaymentsRoute =
+  AuthenticatedReportsPaymentsRouteImport.update({
+    id: '/reports/payments',
+    path: '/reports/payments',
+    getParentRoute: () => AuthenticatedRoute,
+  } as any)
+const CashierCashierIndexRoute = CashierCashierIndexRouteImport.update({
+  id: '/cashier/',
+  path: '/cashier/',
+  getParentRoute: () => CashierRoute,
+} as any)
+const CashierCashierCollectionsRoute =
+  CashierCashierCollectionsRouteImport.update({
+    id: '/cashier/collections',
+    path: '/cashier/collections',
+    getParentRoute: () => CashierRoute,
+  } as any)
+const CashierCashierNotificationsRoute =
+  CashierCashierNotificationsRouteImport.update({
+    id: '/cashier/notifications',
+    path: '/cashier/notifications',
+    getParentRoute: () => CashierRoute,
+  } as any)
+const CashierCashierProfileRoute = CashierCashierProfileRouteImport.update({
+  id: '/cashier/profile',
+  path: '/cashier/profile',
+  getParentRoute: () => CashierRoute,
+} as any)
+const CashierCashierStudentsRoute = CashierCashierStudentsRouteImport.update({
+  id: '/cashier/students',
+  path: '/cashier/students',
+  getParentRoute: () => CashierRoute,
 } as any)
 const AdminAdminSchoolsIndexRoute = AdminAdminSchoolsIndexRouteImport.update({
   id: '/admin/schools/',
   path: '/admin/schools/',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminUsersNewRoute = AdminAdminUsersNewRouteImport.update({
-  id: '/admin/users/new',
-  path: '/admin/users/new',
+const AdminAdminSchoolsIdRoute = AdminAdminSchoolsIdRouteImport.update({
+  id: '/admin/schools/$id',
+  path: '/admin/schools/$id',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminUsersIdRoute = AdminAdminUsersIdRouteImport.update({
-  id: '/admin/users/$id',
-  path: '/admin/users/$id',
+const AdminAdminSchoolsNewRoute = AdminAdminSchoolsNewRouteImport.update({
+  id: '/admin/schools/new',
+  path: '/admin/schools/new',
   getParentRoute: () => AdminRoute,
 } as any)
 const AdminAdminStudentsNewRoute = AdminAdminStudentsNewRouteImport.update({
@@ -238,14 +233,19 @@ const AdminAdminStudentsNewRoute = AdminAdminStudentsNewRouteImport.update({
   path: '/new',
   getParentRoute: () => AdminAdminStudentsRoute,
 } as any)
-const AdminAdminSchoolsNewRoute = AdminAdminSchoolsNewRouteImport.update({
-  id: '/admin/schools/new',
-  path: '/admin/schools/new',
+const AdminAdminUsersIndexRoute = AdminAdminUsersIndexRouteImport.update({
+  id: '/admin/users/',
+  path: '/admin/users/',
   getParentRoute: () => AdminRoute,
 } as any)
-const AdminAdminSchoolsIdRoute = AdminAdminSchoolsIdRouteImport.update({
-  id: '/admin/schools/$id',
-  path: '/admin/schools/$id',
+const AdminAdminUsersIdRoute = AdminAdminUsersIdRouteImport.update({
+  id: '/admin/users/$id',
+  path: '/admin/users/$id',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminAdminUsersNewRoute = AdminAdminUsersNewRouteImport.update({
+  id: '/admin/users/new',
+  path: '/admin/users/new',
   getParentRoute: () => AdminRoute,
 } as any)
 
@@ -502,60 +502,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/terms': {
-      id: '/terms'
-      path: '/terms'
-      fullPath: '/terms'
-      preLoaderRoute: typeof TermsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/reset-password': {
-      id: '/reset-password'
-      path: '/reset-password'
-      fullPath: '/reset-password'
-      preLoaderRoute: typeof ResetPasswordRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/privacy': {
-      id: '/privacy'
-      path: '/privacy'
-      fullPath: '/privacy'
-      preLoaderRoute: typeof PrivacyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/onboarding': {
-      id: '/onboarding'
-      path: '/onboarding'
-      fullPath: '/onboarding'
-      preLoaderRoute: typeof OnboardingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/login': {
-      id: '/login'
-      path: '/login'
-      fullPath: '/login'
-      preLoaderRoute: typeof LoginRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/forgot-password': {
-      id: '/forgot-password'
-      path: '/forgot-password'
-      fullPath: '/forgot-password'
-      preLoaderRoute: typeof ForgotPasswordRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_cashier': {
-      id: '/_cashier'
-      path: ''
+    '/': {
+      id: '/'
+      path: '/'
       fullPath: '/'
-      preLoaderRoute: typeof CashierRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/_authenticated': {
-      id: '/_authenticated'
-      path: ''
-      fullPath: '/'
-      preLoaderRoute: typeof AuthenticatedRouteImport
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_admin': {
@@ -565,39 +516,67 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
+    '/_authenticated': {
+      id: '/_authenticated'
+      path: ''
       fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+      preLoaderRoute: typeof AuthenticatedRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/transactions': {
-      id: '/_authenticated/transactions'
-      path: '/transactions'
-      fullPath: '/transactions'
-      preLoaderRoute: typeof AuthenticatedTransactionsRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/_cashier': {
+      id: '/_cashier'
+      path: ''
+      fullPath: '/'
+      preLoaderRoute: typeof CashierRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/profile': {
-      id: '/_authenticated/profile'
-      path: '/profile'
-      fullPath: '/profile'
-      preLoaderRoute: typeof AuthenticatedProfileRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/forgot-password': {
+      id: '/forgot-password'
+      path: '/forgot-password'
+      fullPath: '/forgot-password'
+      preLoaderRoute: typeof ForgotPasswordRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/payments': {
-      id: '/_authenticated/payments'
-      path: '/payments'
-      fullPath: '/payments'
-      preLoaderRoute: typeof AuthenticatedPaymentsRouteImport
-      parentRoute: typeof AuthenticatedRoute
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_authenticated/notifications': {
-      id: '/_authenticated/notifications'
-      path: '/notifications'
-      fullPath: '/notifications'
-      preLoaderRoute: typeof AuthenticatedNotificationsRouteImport
+    '/onboarding': {
+      id: '/onboarding'
+      path: '/onboarding'
+      fullPath: '/onboarding'
+      preLoaderRoute: typeof OnboardingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/terms': {
+      id: '/terms'
+      path: '/terms'
+      fullPath: '/terms'
+      preLoaderRoute: typeof TermsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/_authenticated/children': {
+      id: '/_authenticated/children'
+      path: '/children'
+      fullPath: '/children'
+      preLoaderRoute: typeof AuthenticatedChildrenRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
     '/_authenticated/home': {
@@ -607,25 +586,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AuthenticatedHomeRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
-    '/_authenticated/children': {
-      id: '/_authenticated/children'
-      path: '/children'
-      fullPath: '/children'
-      preLoaderRoute: typeof AuthenticatedChildrenRouteImport
+    '/_authenticated/notifications': {
+      id: '/_authenticated/notifications'
+      path: '/notifications'
+      fullPath: '/notifications'
+      preLoaderRoute: typeof AuthenticatedNotificationsRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
-    '/_cashier/cashier/': {
-      id: '/_cashier/cashier/'
-      path: '/cashier'
-      fullPath: '/cashier/'
-      preLoaderRoute: typeof CashierCashierIndexRouteImport
-      parentRoute: typeof CashierRoute
+    '/_authenticated/payments': {
+      id: '/_authenticated/payments'
+      path: '/payments'
+      fullPath: '/payments'
+      preLoaderRoute: typeof AuthenticatedPaymentsRouteImport
+      parentRoute: typeof AuthenticatedRoute
     }
-    '/_authenticated/receipts/': {
-      id: '/_authenticated/receipts/'
-      path: '/receipts'
-      fullPath: '/receipts/'
-      preLoaderRoute: typeof AuthenticatedReceiptsIndexRouteImport
+    '/_authenticated/profile': {
+      id: '/_authenticated/profile'
+      path: '/profile'
+      fullPath: '/profile'
+      preLoaderRoute: typeof AuthenticatedProfileRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/transactions': {
+      id: '/_authenticated/transactions'
+      path: '/transactions'
+      fullPath: '/transactions'
+      preLoaderRoute: typeof AuthenticatedTransactionsRouteImport
       parentRoute: typeof AuthenticatedRoute
     }
     '/_admin/admin/': {
@@ -635,81 +621,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAdminIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_cashier/cashier/students': {
-      id: '/_cashier/cashier/students'
-      path: '/cashier/students'
-      fullPath: '/cashier/students'
-      preLoaderRoute: typeof CashierCashierStudentsRouteImport
-      parentRoute: typeof CashierRoute
-    }
-    '/_cashier/cashier/profile': {
-      id: '/_cashier/cashier/profile'
-      path: '/cashier/profile'
-      fullPath: '/cashier/profile'
-      preLoaderRoute: typeof CashierCashierProfileRouteImport
-      parentRoute: typeof CashierRoute
-    }
-    '/_cashier/cashier/notifications': {
-      id: '/_cashier/cashier/notifications'
-      path: '/cashier/notifications'
-      fullPath: '/cashier/notifications'
-      preLoaderRoute: typeof CashierCashierNotificationsRouteImport
-      parentRoute: typeof CashierRoute
-    }
-    '/_cashier/cashier/collections': {
-      id: '/_cashier/cashier/collections'
-      path: '/cashier/collections'
-      fullPath: '/cashier/collections'
-      preLoaderRoute: typeof CashierCashierCollectionsRouteImport
-      parentRoute: typeof CashierRoute
-    }
-    '/_authenticated/reports/payments': {
-      id: '/_authenticated/reports/payments'
-      path: '/reports/payments'
-      fullPath: '/reports/payments'
-      preLoaderRoute: typeof AuthenticatedReportsPaymentsRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_authenticated/receipts/$id': {
-      id: '/_authenticated/receipts/$id'
-      path: '/receipts/$id'
-      fullPath: '/receipts/$id'
-      preLoaderRoute: typeof AuthenticatedReceiptsIdRouteImport
-      parentRoute: typeof AuthenticatedRoute
-    }
-    '/_admin/admin/students-overview': {
-      id: '/_admin/admin/students-overview'
-      path: '/admin/students-overview'
-      fullPath: '/admin/students-overview'
-      preLoaderRoute: typeof AdminAdminStudentsOverviewRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/_admin/admin/students': {
-      id: '/_admin/admin/students'
-      path: '/admin/students'
-      fullPath: '/admin/students'
-      preLoaderRoute: typeof AdminAdminStudentsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/_admin/admin/profile': {
-      id: '/_admin/admin/profile'
-      path: '/admin/profile'
-      fullPath: '/admin/profile'
-      preLoaderRoute: typeof AdminAdminProfileRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/_admin/admin/parents': {
-      id: '/_admin/admin/parents'
-      path: '/admin/parents'
-      fullPath: '/admin/parents'
-      preLoaderRoute: typeof AdminAdminParentsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/_admin/admin/notifications': {
-      id: '/_admin/admin/notifications'
-      path: '/admin/notifications'
-      fullPath: '/admin/notifications'
-      preLoaderRoute: typeof AdminAdminNotificationsRouteImport
+    '/_admin/admin/collections': {
+      id: '/_admin/admin/collections'
+      path: '/admin/collections'
+      fullPath: '/admin/collections'
+      preLoaderRoute: typeof AdminAdminCollectionsRouteImport
       parentRoute: typeof AdminRoute
     }
     '/_admin/admin/fees': {
@@ -719,19 +635,96 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAdminFeesRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_admin/admin/collections': {
-      id: '/_admin/admin/collections'
-      path: '/admin/collections'
-      fullPath: '/admin/collections'
-      preLoaderRoute: typeof AdminAdminCollectionsRouteImport
+    '/_admin/admin/notifications': {
+      id: '/_admin/admin/notifications'
+      path: '/admin/notifications'
+      fullPath: '/admin/notifications'
+      preLoaderRoute: typeof AdminAdminNotificationsRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_admin/admin/users/': {
-      id: '/_admin/admin/users/'
-      path: '/admin/users'
-      fullPath: '/admin/users/'
-      preLoaderRoute: typeof AdminAdminUsersIndexRouteImport
+    '/_admin/admin/parents': {
+      id: '/_admin/admin/parents'
+      path: '/admin/parents'
+      fullPath: '/admin/parents'
+      preLoaderRoute: typeof AdminAdminParentsRouteImport
       parentRoute: typeof AdminRoute
+    }
+    '/_admin/admin/profile': {
+      id: '/_admin/admin/profile'
+      path: '/admin/profile'
+      fullPath: '/admin/profile'
+      preLoaderRoute: typeof AdminAdminProfileRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/_admin/admin/students': {
+      id: '/_admin/admin/students'
+      path: '/admin/students'
+      fullPath: '/admin/students'
+      preLoaderRoute: typeof AdminAdminStudentsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/_admin/admin/students-overview': {
+      id: '/_admin/admin/students-overview'
+      path: '/admin/students-overview'
+      fullPath: '/admin/students-overview'
+      preLoaderRoute: typeof AdminAdminStudentsOverviewRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/_authenticated/receipts/': {
+      id: '/_authenticated/receipts/'
+      path: '/receipts'
+      fullPath: '/receipts/'
+      preLoaderRoute: typeof AuthenticatedReceiptsIndexRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/receipts/$id': {
+      id: '/_authenticated/receipts/$id'
+      path: '/receipts/$id'
+      fullPath: '/receipts/$id'
+      preLoaderRoute: typeof AuthenticatedReceiptsIdRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_authenticated/reports/payments': {
+      id: '/_authenticated/reports/payments'
+      path: '/reports/payments'
+      fullPath: '/reports/payments'
+      preLoaderRoute: typeof AuthenticatedReportsPaymentsRouteImport
+      parentRoute: typeof AuthenticatedRoute
+    }
+    '/_cashier/cashier/': {
+      id: '/_cashier/cashier/'
+      path: '/cashier'
+      fullPath: '/cashier/'
+      preLoaderRoute: typeof CashierCashierIndexRouteImport
+      parentRoute: typeof CashierRoute
+    }
+    '/_cashier/cashier/collections': {
+      id: '/_cashier/cashier/collections'
+      path: '/cashier/collections'
+      fullPath: '/cashier/collections'
+      preLoaderRoute: typeof CashierCashierCollectionsRouteImport
+      parentRoute: typeof CashierRoute
+    }
+    '/_cashier/cashier/notifications': {
+      id: '/_cashier/cashier/notifications'
+      path: '/cashier/notifications'
+      fullPath: '/cashier/notifications'
+      preLoaderRoute: typeof CashierCashierNotificationsRouteImport
+      parentRoute: typeof CashierRoute
+    }
+    '/_cashier/cashier/profile': {
+      id: '/_cashier/cashier/profile'
+      path: '/cashier/profile'
+      fullPath: '/cashier/profile'
+      preLoaderRoute: typeof CashierCashierProfileRouteImport
+      parentRoute: typeof CashierRoute
+    }
+    '/_cashier/cashier/students': {
+      id: '/_cashier/cashier/students'
+      path: '/cashier/students'
+      fullPath: '/cashier/students'
+      preLoaderRoute: typeof CashierCashierStudentsRouteImport
+      parentRoute: typeof CashierRoute
     }
     '/_admin/admin/schools/': {
       id: '/_admin/admin/schools/'
@@ -740,18 +733,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAdminSchoolsIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_admin/admin/users/new': {
-      id: '/_admin/admin/users/new'
-      path: '/admin/users/new'
-      fullPath: '/admin/users/new'
-      preLoaderRoute: typeof AdminAdminUsersNewRouteImport
+    '/_admin/admin/schools/$id': {
+      id: '/_admin/admin/schools/$id'
+      path: '/admin/schools/$id'
+      fullPath: '/admin/schools/$id'
+      preLoaderRoute: typeof AdminAdminSchoolsIdRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_admin/admin/users/$id': {
-      id: '/_admin/admin/users/$id'
-      path: '/admin/users/$id'
-      fullPath: '/admin/users/$id'
-      preLoaderRoute: typeof AdminAdminUsersIdRouteImport
+    '/_admin/admin/schools/new': {
+      id: '/_admin/admin/schools/new'
+      path: '/admin/schools/new'
+      fullPath: '/admin/schools/new'
+      preLoaderRoute: typeof AdminAdminSchoolsNewRouteImport
       parentRoute: typeof AdminRoute
     }
     '/_admin/admin/students/new': {
@@ -761,18 +754,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminAdminStudentsNewRouteImport
       parentRoute: typeof AdminAdminStudentsRoute
     }
-    '/_admin/admin/schools/new': {
-      id: '/_admin/admin/schools/new'
-      path: '/admin/schools/new'
-      fullPath: '/admin/schools/new'
-      preLoaderRoute: typeof AdminAdminSchoolsNewRouteImport
+    '/_admin/admin/users/': {
+      id: '/_admin/admin/users/'
+      path: '/admin/users'
+      fullPath: '/admin/users/'
+      preLoaderRoute: typeof AdminAdminUsersIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/_admin/admin/schools/$id': {
-      id: '/_admin/admin/schools/$id'
-      path: '/admin/schools/$id'
-      fullPath: '/admin/schools/$id'
-      preLoaderRoute: typeof AdminAdminSchoolsIdRouteImport
+    '/_admin/admin/users/$id': {
+      id: '/_admin/admin/users/$id'
+      path: '/admin/users/$id'
+      fullPath: '/admin/users/$id'
+      preLoaderRoute: typeof AdminAdminUsersIdRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/_admin/admin/users/new': {
+      id: '/_admin/admin/users/new'
+      path: '/admin/users/new'
+      fullPath: '/admin/users/new'
+      preLoaderRoute: typeof AdminAdminUsersNewRouteImport
       parentRoute: typeof AdminRoute
     }
   }
